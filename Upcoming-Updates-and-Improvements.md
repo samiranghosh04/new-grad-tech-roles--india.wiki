@@ -1,4 +1,4 @@
-# Upcoming Updates and Improvements Wiki
+# Upcoming Updates and Improvements
 
 Welcome to the **Upcoming Updates and Improvements** wiki for the **New Grad Tech Roles - India** repository! This page provides insights into the upcoming enhancements, additions, and changes that we're actively working on to make this repository an even more valuable resource for new graduates in the Indian tech industry.
 
