@@ -38,7 +38,7 @@ We're actively looking for individuals who share our passion for helping new gra
 
 ### 2. Community Building
 
-While we're currently a solo contributor, building a community around this repository is a future goal. Collaborative discussions, sharing experiences, and engaging with fellow tech enthusiasts will enrich the repository's content and impact.
+While I am currently the sole contributor and maintainer, building a community around this repository is a future goal. Collaborative discussions, sharing experiences, and engaging with fellow tech enthusiasts will enrich the repository's content and impact.
 
 ## Verification Guidelines
 
