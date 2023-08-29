@@ -56,6 +56,6 @@ Challenge yourself and showcase your skills by participating in hackathons. This
 
 Feel free to explore the sections that resonate with your goals and aspirations. Remember that this wiki is a community-driven effort, and its accuracy relies on the collective input and efforts of the community. Verify information from official sources before taking any action. If you have questions, or suggestions, or want to engage with the community, feel free to do so through discussions, issues, and pull requests.
 
-**Note:** The content and structure of this wiki are continuously evolving. We encourage active participation and collaboration to maintain the wiki's accuracy and relevance over time. For upcoming updates check this out - []().
+**Note:** The content and structure of this wiki are continuously evolving. We encourage active participation and collaboration to maintain the wiki's accuracy and relevance over time. For upcoming updates check this page out - [Upcoming Updates and Improvements](https://github.com/samiranghosh04/new-grad-tech-roles--india/wiki/Upcoming-Updates-and-Improvements).
 
 ---
