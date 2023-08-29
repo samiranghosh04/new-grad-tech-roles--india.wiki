@@ -6,13 +6,14 @@ Welcome to the official wiki for the **New Grad Tech Roles - India** repository!
 
 1. [Getting Started](#getting-started)
 2. [Contributing](#contributing)
-3. [Resources](#resources)
-4. [Job Listings](#job-listings)
-5. [Internship Listings](#internship-listings)
-6. [Off-Campus Drives](#off-campus-drives)
-7. [Diversity Programs](#diversity-programs)
-8. [Talent Networks](#talent-networks)
-9. [Hackathons](#hackathons)
+3. [Helpful Resources](#helpful-resources)
+4. [Mental Health Resources](#mental-health-resources)
+5. [Job Listings](#job-listings)
+6. [Internship Listings](#internship-listings)
+7. [Off-Campus Drives](#off-campus-drives)
+8. [Diversity Programs](#diversity-programs)
+9. [Talent Networks](#talent-networks)
+10. [Hackathons](#hackathons)
 
 ## Getting Started
 
@@ -22,9 +23,12 @@ If you're new to this repository and its mission, this section will guide you th
 
 The heart of this repository lies in the collaborative efforts of the community. If you have job openings, internship opportunities, off-campus drives, diversity programs, talent network opportunities, or hackathons to add, we encourage you to contribute by creating a pull request. Please refer to the **[Contributing Guide](CONTRIBUTING.md)** to understand the process and guidelines for contributing effectively.
 
-## Resources
+## Helpful Resources
 
 This section is a treasure trove of resources aimed at helping you prepare for technical interviews and enhancing your skills. From interview guides and coding challenges to system design primers and aptitude resources, these materials are curated to empower you in your career journey. Whether you're looking to strengthen your algorithms knowledge or polish your system design skills, you'll find something valuable here.
+
+## Mental Health Resources
+Taking care of one's mental well-being is crucial, especially in the tech industry. We're in the process of curating mental health resources tailored to new graduates entering the tech workforce. These resources will offer guidance, tips, and strategies to navigate the challenges and stresses that can arise in this field. We have added some resources and more will be hopefully added soon.
 
 ## Job Listings
 
@@ -52,7 +56,6 @@ Challenge yourself and showcase your skills by participating in hackathons. This
 
 Feel free to explore the sections that resonate with your goals and aspirations. Remember that this wiki is a community-driven effort, and its accuracy relies on the collective input and efforts of the community. Verify information from official sources before taking any action. If you have questions, or suggestions, or want to engage with the community, feel free to do so through discussions, issues, and pull requests.
 
-**Note:** The content and structure of this wiki are continuously evolving. We encourage active participation and collaboration to maintain the wiki's accuracy and relevance over time.
+**Note:** The content and structure of this wiki are continuously evolving. We encourage active participation and collaboration to maintain the wiki's accuracy and relevance over time. For upcoming updates check this out - []().
 
 ---
-
