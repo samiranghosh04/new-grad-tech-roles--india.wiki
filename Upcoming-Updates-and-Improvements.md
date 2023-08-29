@@ -53,7 +53,7 @@ Your contributions are valuable, and we want to make the process as productive a
 
 We believe that structured communication leads to productive collaboration. To that end, we'll be introducing issue templates that guide contributors in providing comprehensive information when raising issues or suggesting enhancements. This will help in better understanding and addressing the community's needs.
 
-##Upcoming US-Based Roles
+## Upcoming US-Based Roles
 
 Expanding our horizons, we're working on adding leads for tech roles based in the United States. This addition will provide our community members with opportunities beyond India and widen the scope for international career prospects. While our primary commitment remains India-based roles, we'll be introducing some noteworthy leads for tech roles based in the United States. These additions will provide a broader perspective for our community members, complementing the repository's core focus.
 
