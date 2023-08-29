@@ -6,11 +6,12 @@ Welcome to the **Upcoming Updates and Improvements** wiki for the **New Grad Tec
 
 1. [Introduction](#introduction)
 2. [Content Expansion](#content-expansion)
-3. [Mental Health Resources](#mental-health-resources)
+3. [More Mental Health Resources](#more-mental-health-resources)
 4. [Contributor Engagement](#contributor-engagement)
 5. [Verification Guidelines](#verification-guidelines)
 6. [Contributing Guidelines Enhancement](#contributing-guidelines-enhancement)
 7. [Issue Templates](#issue-templates)
+8. [Upcoming US-Based Roles](#upcoming-us-based-roles)
 
 ## Introduction
 
@@ -26,9 +27,9 @@ We're dedicated to broadening the diversity programs section. Expect to find an 
 
 I'll be collaborating with interns from various tech companies to bring you insights into their internship experiences. This addition will provide you with firsthand accounts of what it's like to intern at different companies, the projects they're involved in, and the skills they're acquiring.
 
-## Mental Health Resources
+## More Mental Health Resources
 
-Taking care of one's mental well-being is crucial, especially in the tech industry. We're in the process of curating mental health resources tailored to new graduates entering the tech workforce. These resources will offer guidance, tips, and strategies to navigate the challenges and stresses that can arise in this field.
+Taking care of one's mental well-being is crucial, especially in the tech industry. We're in the process of curating mental health resources tailored to new graduates entering the tech workforce. These resources will offer guidance, tips, and strategies to navigate the challenges and stresses that can arise in this field. We have added some resources and more will be hopefully added soon.
 
 ## Contributor Engagement
 
@@ -52,11 +53,15 @@ Your contributions are valuable, and we want to make the process as productive a
 
 We believe that structured communication leads to productive collaboration. To that end, we'll be introducing issue templates that guide contributors in providing comprehensive information when raising issues or suggesting enhancements. This will help in better understanding and addressing the community's needs.
 
-Stay tuned for these upcoming updates and improvements! We're committed to making the **New Grad Tech Roles - India** repository a resource that not only aids in job searches but also supports holistic well-being and community engagement.
+##Upcoming US-Based Roles
+
+Expanding our horizons, we're working on adding leads for tech roles based in the United States. This addition will provide our community members with opportunities beyond India and widen the scope for international career prospects. While our primary commitment remains India-based roles, we'll be introducing some noteworthy leads for tech roles based in the United States. These additions will provide a broader perspective for our community members, complementing the repository's core focus.
+
+We're excited about these upcoming enhancements and look forward to your continued engagement. Your feedback and contributions drive the growth of this repository, supporting your journey in the ever-evolving tech landscape. Stay tuned for these upcoming updates and improvements! We're committed to making the **New Grad Tech Roles - India** repository a resource that not only aids in job searches but also supports holistic well-being and community engagement.
 
 Please note that the timeline for these updates may vary, and I appreciate your patience and support as I work diligently to bring these enhancements to fruition.
 
-If you have any ideas, suggestions, or thoughts to share, I encourage you to engage in the repository's [Discussions](https://github.com/yourusername/yourrepositoryname/discussions) section.
+If you have any ideas, suggestions, or thoughts to share, I encourage you to engage in the repository's [Discussions](https://github.com/samiranghosh04/new-grad-tech-roles--india/discussions) section.
 
 **Note:** This wiki page will evolve as we progress and adapt to the evolving needs of the repository and its community.
 
