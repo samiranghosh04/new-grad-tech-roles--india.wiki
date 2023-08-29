@@ -23,9 +23,9 @@ As the sole contributor and maintainer of the **New Grad Tech Roles - India** re
 
 We're dedicated to broadening the diversity programs section. Expect to find an expanded list of programs that promote inclusivity, offer support to underrepresented groups, and encourage diversity in the tech industry.
 
-### 2. Internship Insights and Success Stories
+### 2. Career Insights and Success Stories
 
-I'll be collaborating with interns from various tech companies to bring you insights into their internship experiences. This addition will provide you with firsthand accounts of what it's like to intern at different companies, the projects they're involved in, and the skills they're acquiring.
+I'll be trying to collaborate with interns and employees from various tech companies to bring you insights into their internship and job experiences along with their road to success. This addition will provide you with firsthand accounts of what it's like to intern, or an employee at different companies, the projects they're involved in, the skills they're acquiring, and what it took for them to get there.
 
 ## More Mental Health Resources
 
