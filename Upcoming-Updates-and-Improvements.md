@@ -9,9 +9,7 @@ Welcome to the **Upcoming Updates and Improvements** wiki for the **New Grad Tec
 3. [More Mental Health Resources](#more-mental-health-resources)
 4. [Contributor Engagement](#contributor-engagement)
 5. [Verification Guidelines](#verification-guidelines)
-6. [Contributing Guidelines Enhancement](#contributing-guidelines-enhancement)
-7. [Issue Templates](#issue-templates)
-8. [Upcoming US-Based Roles](#upcoming-us-based-roles)
+6. [Upcoming US-Based Roles](#upcoming-us-based-roles)
 
 ## Introduction
 
