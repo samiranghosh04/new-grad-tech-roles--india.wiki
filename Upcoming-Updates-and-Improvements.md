@@ -45,14 +45,6 @@ While I am currently the sole contributor and maintainer, building a community a
 
 To ensure the accuracy and reliability of the information provided, we're working on introducing verification guidelines. These guidelines will help maintain the quality of the repository's content by ensuring that information is sourced from credible and official channels.
 
-## Contributing Guidelines Enhancement
-
-Your contributions are valuable, and we want to make the process as productive as possible. The contributing guidelines will be enhanced to provide clearer instructions on how to contribute effectively. This will streamline the contribution process and ensure that all contributions align with the repository's goals.
-
-## Issue Templates
-
-We believe that structured communication leads to productive collaboration. To that end, we'll be introducing issue templates that guide contributors in providing comprehensive information when raising issues or suggesting enhancements. This will help in better understanding and addressing the community's needs.
-
 ## Upcoming US-Based Roles
 
 Expanding our horizons, we're working on adding leads for tech roles based in the United States. This addition will provide our community members with opportunities beyond India and widen the scope for international career prospects. While our primary commitment remains India-based roles, we'll be introducing some noteworthy leads for tech roles based in the United States. These additions will provide a broader perspective for our community members, complementing the repository's core focus.
